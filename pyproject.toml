@@ -1,0 +1,8 @@
+[project]
+name = "cyber-log-sentinel"
+version = "0.1.0"
+description = "Offline brute-force and suspicious-login detection for JSONL authentication logs"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["."]
